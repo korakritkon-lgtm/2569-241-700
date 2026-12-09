@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+</head>
+<body>
+
+  <h1>Register</h1>
+  <hr>
+
+  <form action="https://httpbin.org/post" method="post">
+
+  
+    <table cellpadding="10">
+
+      <!-- Username -->
+      <tr>
+        <td align="right" valign="top">
+          <label for="username">Username:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <input type="text" id="username" name="username" size="50" required><br>
+          <small>DO NOT register using a proxy, VPN, Tor, or open wifi (e.g., a cafe wifi).
+          Use your home internet, you will be rejected otherwise.</small>
+        </td>
+      </tr>
+
+      <!-- Email -->
+      <tr>
+        <td align="right" valign="top">
+          <label for="email">Email:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <input type="email" id="email" name="email" size="50" required>
+        </td>
+      </tr>
+
+      <!-- Password -->
+      <tr>
+        <td align="right" valign="top">
+          <label for="password">Password:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <input type="password" id="password" name="password" size="40" required>
+          <!-- สลับ type ระหว่าง password กับ text -->
+          <input type="checkbox" id="show"
+                 onclick="document.getElementById('password').type = this.checked ? 'text' : 'password'">
+          <label for="show">Show</label><br>
+          <small>Entering a password is required.</small>
+        </td>
+      </tr>
+
+      <!-- Age -->
+      <tr>
+        <td align="right" valign="top">
+          <label for="age">Age:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <!-- type="number" มีปุ่ม + / - ให้อัตโนมัติ -->
+          <input type="number" id="age" name="age" min="1" max="120" required><br>
+          <small>How old are you?</small>
+        </td>
+      </tr>
+
+      <!-- Male or female? -->
+      <tr>
+        <td align="right" valign="top">
+          <label>Male or female?:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <input type="radio" id="male" name="gender" value="male" required>
+          <label for="male">Male</label><br>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+        </td>
+      </tr>
+
+      <!-- ทำไมถึงเขามาเว็บนี้ไอINCEL -->
+      <tr>
+        <td align="right" valign="top">
+          <label for="situation">Explain your situation:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <textarea id="situation" name="situation" rows="4" cols="50" required></textarea><br>
+          <small>Why do you want to join? Tell us about yourself.
+          If you are lazy here you will be rejected.</small>
+        </td>
+      </tr>
+
+      <!-- Verification -->
+      <tr>
+        <td align="right" valign="top">
+          <label>Verification:</label><br>
+          <small>Required</small>
+        </td>
+        <td>
+          <input type="checkbox" id="verify" name="verify" value="yes" required>
+          <label for="verify">I am not a robot</label>
+        </td>
+      </tr>
+
+      <!-- ยอมรับเงื่อนไข -->
+      <tr>
+        <td></td>
+        <td>
+          <input type="checkbox" id="agree" name="agree" value="yes" required>
+          <label for="agree">I agree to the <a href="#" target="_blank">terms and privacy policy</a>.</label>
+        </td>
+      </tr>
+
+      <!-- ปุ่ม Register -->
+      <tr>
+        <td></td>
+        <td>
+          <button type="submit">Register</button>
+        </td>
+      </tr>
+
+    </table>
+  </form>
+
+</body>
+</html>
